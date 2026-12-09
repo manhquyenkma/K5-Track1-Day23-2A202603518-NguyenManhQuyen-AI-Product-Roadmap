@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Mạnh Quyền
+- Mã học viên: 2A202603518
+- Lớp: K5 - Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Nguyễn Mạnh Quyền
+- Repo làm chung của nhóm: làm một mình (https://github.com/manhquyenkma/K5-Track1-Day23-2A202603518-NguyenManhQuyen-AI-Product-Roadmap)
+- Sản phẩm AI của nhóm: ClaimCheck AI — Trợ lý AI trích xuất chứng từ, đối chiếu bảng quyền lợi và sơ thẩm hồ sơ yêu cầu bồi thường bảo hiểm sức khỏe ngoại trú cho nhân viên thẩm định tại các công ty bảo hiểm và đơn vị TPA quy mô vừa.
 
 | Nhiệm vụ | File |
 |---|---|
